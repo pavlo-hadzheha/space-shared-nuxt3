@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "nuxi dev",
-    "build": "nuxi build",
-    "start": "node .output/server/index.mjs",
+    "dev": "node init && nuxi dev",
+    "build": "node init && nuxi build",
+    "start": "node init && node .output/server/index.mjs",
     "lint": "eslint --ext .ts,.js,.vue ."
   },
   "devDependencies": {
