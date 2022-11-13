@@ -1,13 +1,17 @@
+import { AutoMap } from '@automapper/classes';
 import { Column, Entity, ObjectID, ObjectIdColumn } from 'typeorm';
 
 @Entity()
 export class Category {
-    @ObjectIdColumn({ name: '_id' })
-    id?: string;
+    @AutoMap()
+    @ObjectIdColumn()
+    _id: ObjectID;
 
+    @AutoMap()
     @Column()
-    public name: string;
+    name: string;
 
+    @AutoMap()
     @Column()
-    public path: string;
+    path: string;
 }
